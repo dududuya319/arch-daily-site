@@ -1,1 +1,37 @@
-<!doctype html><meta charset='utf-8'><title>建筑工具日报</title><body style='font-family:system-ui;padding:40px;line-height:1.8'><h1>建筑工具日报</h1><p>首期日报尚未生成，等第一次工作流跑完即可访问。</p></body>
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>建筑工具日报 · 历史</title><style>
+:root{--bg:#fff;--fg:#1a1a1a;--muted:#6b7280;--line:#e5e7eb;--accent:#0f766e;--warn:#b45309}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1115;--fg:#e8e8e8;--muted:#9aa0a6;--line:#262b33;--accent:#34d399;--warn:#fbbf24}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);
+ font:16px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+ -webkit-text-size-adjust:100%}
+.wrap{max-width:720px;margin:0 auto;padding:20px 16px 64px}
+header{border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:22px}
+h1{font-size:20px;margin:0 0 6px;letter-spacing:.01em}
+.sub{color:var(--muted);font-size:13px;margin:0}
+h2{font-size:15px;margin:30px 0 10px;color:var(--muted);font-weight:600;letter-spacing:.06em}
+ol.rank{list-style:none;margin:0;padding:0}
+ol.rank li{display:flex;align-items:baseline;gap:10px;padding:11px 0;border-bottom:1px solid var(--line)}
+ol.rank li:last-child{border-bottom:0}
+.n{color:var(--muted);font-variant-numeric:tabular-nums;min-width:1.4em;font-size:14px}
+.repo{flex:1;min-width:0;overflow-wrap:anywhere}
+.repo a{color:var(--fg);text-decoration:none;font-weight:600}
+.repo a:hover{color:var(--accent)}
+.metric{color:var(--muted);font-size:13px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.up{color:var(--accent);font-weight:600}
+details{border-bottom:1px solid var(--line);padding:12px 0}
+details summary{cursor:pointer;font-weight:600;list-style:none}
+details summary::-webkit-details-marker{display:none}
+details summary::before{content:"▸ ";color:var(--muted)}
+details[open] summary::before{content:"▾ "}
+details ul{margin:8px 0 0;padding-left:20px}
+details li{margin:4px 0}
+dl{margin:10px 0 0}
+dt{font-size:12px;color:var(--muted);margin-top:10px;letter-spacing:.05em}
+dd{margin:2px 0 0}
+.note{background:rgba(180,83,9,.12);background:color-mix(in srgb,var(--warn) 12%,transparent);border-left:3px solid var(--warn);
+ padding:10px 12px;border-radius:4px;margin:0 0 12px;font-size:14px}
+.empty{color:var(--muted);font-size:14px;font-style:italic}
+footer{margin-top:40px;padding-top:14px;border-top:1px solid var(--line);color:var(--muted);font-size:12px}
+footer a{color:var(--muted)}
+</style></head><body><div class="wrap"><header><h1>GitHub 建筑工具日报</h1><p class="sub">每日更新 · 点击日期查看</p></header><ol class="rank"><li><span class="n">·</span><span class="repo"><a href="2026-12-08.html">2026-12-08</a></span><span class="metric">3 项</span></li></ol><footer><p><a href="latest.html">最新一期</a></p></footer></div></body></html>
