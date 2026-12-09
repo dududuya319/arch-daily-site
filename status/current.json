@@ -1,8 +1,9 @@
 {
-  "state": "running",
+  "state": "finished",
   "run_id": "48282344200",
   "run_attempt": "1",
   "event": "push",
   "date": "2026-12-09",
-  "started_at": "2026-12-09T10:33:32Z"
+  "result": "success",
+  "finished_at": "2026-12-09T10:41:43Z"
 }
