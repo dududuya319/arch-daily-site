@@ -1,8 +1,9 @@
 {
-  "state": "running",
+  "state": "finished",
   "run_id": "49182381557",
   "run_attempt": "1",
   "event": "schedule",
   "date": "2026-12-14",
-  "started_at": "2026-12-14T00:02:50Z"
+  "result": "success",
+  "finished_at": "2026-12-14T00:11:10Z"
 }
